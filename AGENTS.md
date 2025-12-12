@@ -44,6 +44,5 @@ Files are prefixed with a step number, followed by the type of document:
 -   **Git Commits**: Major steps (e.g., completing a derivation-critique-response cycle) should be committed with clear messages (e.g., "Step 1", "Step 2").
 
 ## Current Status
--   **Step 1**: Initial derivation completed (`1_derivation.md`).
--   **Next**: Awaiting `1_critique.md`.
-
+-   **Step 2**: Revised derivation completed (`2_derivation.md`).
+-   **Next**: Awaiting `2_critique.md`.
